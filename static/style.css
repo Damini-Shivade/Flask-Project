@@ -1,0 +1,149 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body{
+    background:#eef2f8;
+    min-height:100vh;
+    
+}
+
+/* Navbar */
+.navbar{
+    background:#4a6fa5;
+    padding:15px 30px;
+}
+
+.nav-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+.nav-links a{
+    color:white;
+    margin-left:18px;
+    text-decoration:none;
+}
+
+.nav-links a:hover{
+    text-decoration:underline;
+}
+
+/* Dashboard heading and welcome text */
+h3{
+    text-align:center;
+    margin-top:10px;
+}
+
+/* Center logout button */
+a button{
+    display:block;
+    margin:20px auto;
+}
+
+.dashboard{
+    text-align:center;
+}
+
+/* Page content */
+h1{
+    text-align:center;
+    margin-top:40px;
+    margin-bottom:20px;
+}
+
+/* Form card */
+form{
+    width:340px;
+    background:white;
+    margin:0 auto;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* Inputs */
+input{
+    width:100%;
+    padding:10px;
+    margin:6px 0;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+/* Submit buttons */
+input[type="submit"],
+input[type="button"],
+button{
+    background:#6c8ed9;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+input[type="submit"]:hover,
+input[type="button"]:hover,
+button:hover{
+    background:#5678c5;
+}
+
+/* Login/Register small link button */
+.small-btn{
+    display:block;
+    width:150px;
+    margin:15px auto;
+    text-align:center;
+    text-decoration:none;
+}
+
+.small-btn button{
+    width:100%;
+}
+
+/* Flash messages */
+.flash{
+    width:340px;
+    margin:15px auto;
+    background:#7bd389;
+    color:white;
+    padding:12px;
+    border-radius:6px;
+    text-align:center;
+}
+
+/* Dashboard */
+ul{
+    list-style:none;
+    width:340px;
+    margin:20px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+
+ul li{
+    margin:6px 0;
+}
+
+footer{
+    text-align:center;
+    margin-top:20px;
+    color:#555;
+}

@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Register{% endblock %}
+
+{% block content %}
+<h1>Join our platform</h1>
+
+<form method="POST" action="{{ url_for('register') }}">
+    <input type="text" name="name" placeholder="Full Name" required><br>
+    <input type="email" name="email" placeholder="Email" required><br>
+    <input type="text" name="username" placeholder="Username" required><br>
+    <input type="password" name="password" placeholder="Password" required><br>
+    <input type="password" name="c_password" placeholder="Confirm Password" required><br>
+    <input type="submit" value="Rgister"><br><br>
+    Already have an account? Login here.
+</form>
+<a href="/login" class="small-btn">
+        <button>Login</button>
+</a>
+{% endblock %}

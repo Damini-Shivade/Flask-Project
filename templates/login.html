@@ -1,0 +1,17 @@
+{% extends "base.html"%}
+{% block title %}Service Flask{% endblock %}
+
+{% block content %}
+<h1>Login Your Account</h1><br>
+<form method="POST"  action="{{ url_for('login') }}">
+    Email : <input type="email" name="email" placeholder="Enter your email" required><br>
+    Password : <input type="password" name="password" placeholder="Enter password" required><br>
+    <input type="submit" value="Login"><br><br>
+    <p>Don't have an account? Register here.  </p>
+    <a href="/register">
+        <input type="button" value="Register">
+    </a>
+</form>
+
+<footer>👉 Helps practice layout repetition.</footer>
+{% endblock %}
